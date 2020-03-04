@@ -6,6 +6,13 @@ _**Note:** This is a community-powered wiki. If you see something missing or inc
 
 ## Introductory questions:
 
-1. [What is ham radio?](https://github.com/amingilani/pakistan-hams/wiki/What-is-ham-radio%3F)
-1. _Why use ham radio? [TODO]_
+1. [What is ham radio and why should we use it?](https://github.com/amingilani/pakistan-hams/wiki/What-is-ham-radio-and-why-should-we-use-it%3F)
 1. _How do I get licensed in Pakistan? [TODO]_
+
+## Study Guide
+
+The authoritative source to base your study on is the PTA-published [licensing exam syllabus](https://www.pta.gov.pk/media/rbsforms/Syllabus08042016.pdf). We can break it down into the following sub-topics:
+
+1. _Elementary electricity and magnetism [TODO]_
+1. _Elementary radio theory [TODO]_
+1. _Operational Knowledge [TODO]_
