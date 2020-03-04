@@ -10,24 +10,26 @@ Based on this definition, we understand that amateur radio is two-way communicat
 
 ## Who are these ham radio operators?
 
-These are ordinary individuals like you, or me. Hams, as they are called, in Pakistan range from teachers, doctors, lawyers, computer scientists, to government officials. They can be of any gender, and while having a technical degree helps, it isn't required.
+These are ordinary individuals like you, or me. Hams, as they are called, in Pakistan are a diverse group, they can teachers, doctors, lawyers, computer scientists, members of the armed forces, government officials, or many more. You can be of any gender to be a ham, and while having a technical degree helps, all you require is a [matriculation certificate](https://en.wikipedia.org/wiki/Matriculation#Pakistan) or equivalent.
 
 [![PARS interview video](https://img.youtube.com/vi/B9m_TBsoYSQ/0.jpg)](https://www.youtube.com/watch?v=B9m_TBsoYSQ)  
 _**Video**: Introduction to the Pakistan Amateur Radio Society_
 
 
-## What can I do with a ham radio?
+## What can I do with a ham radio license?
 
 The possibilities are quite literally endless, but here are some popular things:
 
 * Talk to local stations directly or through repeaters
 * Talk to people in nearby countries using satellite repeaters
 * Talk to people all over the world using HF propagation
+* Use morse code in CW mode
 * Use text communication protocols like RTTY
 * Network computers together using Packet Radio
 * Relay station locations using APRS
 * Create your station and antenna systems
 * Be prepared in an emergency, and give assistance when an emergency happens in Pakistan
+* Experiment within the amateur radio bands
 
 Pakistan Amateur Radio Society (PARS) members also provide technical assistance to local police and even communications provide support for public events. PARS especially volunteers when natural disasters occur. When communication networks and cellphone towers are knocked offline and all else fails, amateur radio still works.
 
