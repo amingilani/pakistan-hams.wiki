@@ -1,0 +1,5 @@
+PTA's syllabus requires knowledge of the following:
+
+> Audio/Radio Frequency Bands, resonance (series & parallel), Audio and Radio Frequency transformer, circuit diagram of Radio Receiver and Transmitter (both valve type as well as using solid state devices), receiver characteristics like sensitivity, selectivity, tone, cross modulation interference, squelch, signal to noise ratio, beat frequency oscillator and the distribution of Radio Frequency Spectrum. Similarly in case of transmitter, types of oscillator, different modes of modulation and transmission, radio wave propagation,. Ground waves, ionospheric layers, sky waves, skip zone and fading. Type and kind of Antennae, their construction and characteristics. Measuring Instruments generally used by Amateurs for testing the performance of Receiver, Transmitter and Antenna. Elementary Theory of Space Communication.
+
+This is a lot of material, so don't let it overwhelm you.
