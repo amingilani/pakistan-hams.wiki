@@ -1,1 +1,2 @@
-_**Note:** There is no cost to using this community-powered wiki, however, if you see something missing you are obligated to edit and improve it._
+_**Note:** There is no cost to using this community-powered wiki, however, if you see something missing you are obligated to edit and improve it._  
+_[No rights reserved](https://creativecommons.org/publicdomain/zero/1.0/). To the extent possible under law, The authors of this wiki have waived all copyright and related or neighboring rights to this wiki. This work is published from: Pakistan._
