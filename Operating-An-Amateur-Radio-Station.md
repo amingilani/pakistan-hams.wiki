@@ -13,9 +13,10 @@ The PTA test requires us to learn the following as basic operational knowledge.
 
 Let's break this list down into chunks to memorize:
 
-1. The spectrum regulation and authorities like the PTA and FCC
 1. The ITU, IARU, amateur radio societies like PARS, and how amateur bands are allocated
+1. Spectrum regulation and national authorities like the PTA and FCC
 1. Pakistan's radio and amateur radio regulations
+1. The anatomy of a call sign
 1. The NATO/ICAO phonetic alphabet and figures
 1. Commonly used Q-codes and procedure words
 1. _[TODO]_
