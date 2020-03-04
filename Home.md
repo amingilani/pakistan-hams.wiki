@@ -7,7 +7,7 @@ _**Note:** This is a community-powered wiki. If you see something missing or inc
 ## Introductory questions:
 
 1. [What is ham radio and why should we use it?](https://github.com/amingilani/pakistan-hams/wiki/What-is-ham-radio-and-why-should-we-use-it%3F)
-1. _How do I get licensed in Pakistan? [TODO]_
+1. [How do I get licensed in Pakistan?](https://github.com/amingilani/pakistan-hams/wiki/How-To-Get-An-Amateur-Radio-License-in-Pakistan)
 
 ## Study Guide
 
