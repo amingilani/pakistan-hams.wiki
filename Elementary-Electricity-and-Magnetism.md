@@ -1,8 +1,16 @@
+This section tries to teach you the basics of electricity, what it is and exactly how it flows. This information is vital to your training as an amateur operator and may one day save your life. Some of this information may be new to you, so take your time aborbing this. If at any point you have a question, the community is there to help.
+
 PTA's syllabus requires knowledge of the following:
 
 > Basic theory of electrical terms, static charge, electric current (AC & DC), conductors, insulators, ohms law, amperes, watts, inductance, capacitance, their definitions, unit of measurements and their use in Radio Technology.
 
-This is a lot of material, so don't let it overwhelm you.
+This is a lot of material, so we'll break it down into our own components:
+
+1. Static charge: charged particles and the triboelectric effect
+1. Insulators and Conductors
+1. Coulomb’s law and electric force
+1. Current, voltage, amps, resistance, ohm’s laws
+1. _[TODO]_
 
 
 ## Static charge
