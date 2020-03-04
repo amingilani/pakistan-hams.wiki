@@ -15,4 +15,4 @@ The authoritative source to base your study on is the PTA-published [licensing e
 
 1. _Elementary electricity and magnetism [TODO]_
 1. _Elementary radio theory [TODO]_
-1. _Operational Knowledge [TODO]_
+1. [Operational Knowledge](https://github.com/amingilani/pakistan-hams/wiki/Operating-An-Amateur-Radio-Station)
