@@ -13,6 +13,6 @@ _**Note:** This is a community-powered wiki. If you see something missing or inc
 
 The authoritative source to base your study on is the PTA-published [licensing exam syllabus](https://www.pta.gov.pk/media/rbsforms/Syllabus08042016.pdf). We can break it down into the following sub-topics:
 
-1. _Elementary electricity and magnetism [TODO]_
-1. _Elementary radio theory [TODO]_
+1. [Elementary electricity and magnetism](https://github.com/amingilani/pakistan-hams/wiki/Elementary-Electricity-and-Magnetism)
+1. [Elementary radio theory](https://github.com/amingilani/pakistan-hams/wiki/Elementary-Radio-Theory)
 1. [Operational Knowledge](https://github.com/amingilani/pakistan-hams/wiki/Operating-An-Amateur-Radio-Station)
