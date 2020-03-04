@@ -1,5 +1,3 @@
-# What is ham radio?
-
 Ham radio is another name for amateur radio. The amateur service and amateurs are defined in the Pakistan Table of Frequency Allocations as:
 
 >**Amateur service:** a radiocommunication service for the purpose of self-training, intercommunication and technical investigations carried out by amateurs, that is, by duly authorized persons interested in radio technique solely with a personal aim and without pecuniary interest
