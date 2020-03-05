@@ -11,7 +11,20 @@ Antennas radiate the signal from your transceiver into free space.
 
 ### Half-wave dipole
 
-The half-wave dipole antenna should be your first antenna since it is the easiest to construct. It is made by center-feeding two symmetrical lengths of conductive material, such that the total length of the antenna is half the wavelength of your target resonant frequency.
+The half-wave dipole antenna should be your first antenna since it is the easiest to construct. It is made by center-feeding two symmetrical lengths of conductive material, such that the total length of the antenna is half the wavelength of your target resonant frequency. The antenna may have to be shortened to match the material's velocity factor, and a 1:1 balun may be installed at the feed point to match the unbalanced signal from a coaxial cable to the balanced antenna.
 
-![Half-wave dipole](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Lambdaover2-antenna.svg/506px-Lambdaover2-antenna.svg.png)
-_Image courtesy [MHz`as](https://en.wikipedia.org/wiki/File:Lambdaover2-antenna.svg)_
+![Half-wave dipole](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Lambdaover2-antenna.svg/506px-Lambdaover2-antenna.svg.png)  
+Image courtesy [MHz`as](https://en.wikipedia.org/wiki/File:Lambdaover2-antenna.svg)
+
+#### Construction
+
+You can use any two pieces of metal for your construction, but we suggest starting with soft copper tubing. In Pakistan, these are available at dedicated shops near fridge or AC repair stores. They're called "copper tubing" or "capillary tubing".
+
+Get this as straight as possible, and create a piece as long as half the target wavelength shortened by 4%. We recommend 146 MHz for approximately 98.6 cm. For now, attach the centerline of the coax to one arm, and the outer braiding to the other, and you should have yourself a dipole antenna. We leave it to you on how to mount it.
+
+#### Characteristics
+
+When mounted vertically polarized, the antenna radiates equally out the sides as visualized below:
+
+![Dipole antenna](https://commons.wikimedia.org/wiki/File:Elem-doub-rad-pat-pers.svg)
+
