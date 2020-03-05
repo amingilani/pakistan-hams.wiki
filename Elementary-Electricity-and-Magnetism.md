@@ -7,8 +7,8 @@ PTA's syllabus requires knowledge of the following:
 This is a lot of material, so we'll break it down into our own components:
 
 1. Static charge: charged particles and the triboelectric effect
-1. Insulators and Conductors
 1. Coulomb’s law and electric force
+1. Insulators and Conductors
 1. Current, voltage, amps, resistance, ohm’s laws
 1. Understanding electromagnetic radiation. Putting it all together.
 1. _[TODO]_
@@ -24,21 +24,6 @@ _**Video**: Triboelectric effect and charge | Physics | Khan Academy_
 
 View notes [here](https://www.khanacademy.org/science/physics/ap-physics-1/ap-electric-charge-electric-force-and-voltage/ap-electric-charge-electric-force-and-voltage/electric-charge-ap/a/electric-charge-ap1?modal=1).
 
-## Insulators and Conductors
-
-These videos explain the difference to insulators and conductors as well as the law of conservation of energy as it relates to charge.
-
-
-[![Static Charge](https://img.youtube.com/vi/Sn5CwAODVdI/0.jpg)](https://www.youtube.com/watch?v=Sn5CwAODVdI)  
-_**Video**: Conservation of Charge | Electric charge, electric force, and voltage | Physics | Khan Academy_
-
-
-[![Static Charge](https://img.youtube.com/vi/ZgDIX2GOaxQ/0.jpg)](https://www.youtube.com/watch?v=ZgDIX2GOaxQ)  
-_**Video**: Conductors and Insulators | Physics | Khan Academy_
-
-View notes [here](https://www.khanacademy.org/science/ap-physics-1/ap-electric-charge-electric-force-and-voltage/conservation-of-charge-ap/a/conservation-of-charge-ap-physics-1?modal=1).
-
-
 ## Coulomb’s law and electric force overview
 
 This video explains Coulomb’s law as well as electric force, the latter is fundamental to understanding the electromagnetic spectrum.
@@ -47,6 +32,20 @@ This video explains Coulomb’s law as well as electric force, the latter is fun
 _**Video**: Coulomb's Law | Electrostatics | Electrical engineering | Khan Academy_
 
 View notes [here](https://www.khanacademy.org/science/physics/ap-physics-1/ap-electric-charge-electric-force-and-voltage/ap-electric-charge-electric-force-and-voltage/coulombs-law-and-electric-force-ap/a/coulombs-law-and-electric-force-ap-physics-1?modal=1).
+
+
+## Insulators and Conductors
+
+These videos explain the difference to insulators and conductors as well as the law of conservation of energy as it relates to charge.
+
+[![Static Charge](https://img.youtube.com/vi/ZgDIX2GOaxQ/0.jpg)](https://www.youtube.com/watch?v=ZgDIX2GOaxQ)  
+_**Video**: Conductors and Insulators | Physics | Khan Academy_
+
+[![Static Charge](https://img.youtube.com/vi/Sn5CwAODVdI/0.jpg)](https://www.youtube.com/watch?v=Sn5CwAODVdI)  
+_**Video**: Conservation of Charge | Electric charge, electric force, and voltage | Physics | Khan Academy_
+
+
+View notes [here](https://www.khanacademy.org/science/ap-physics-1/ap-electric-charge-electric-force-and-voltage/conservation-of-charge-ap/a/conservation-of-charge-ap-physics-1?modal=1).
 
 
 ## Current, voltage, amps, resistance, ohm’s laws
