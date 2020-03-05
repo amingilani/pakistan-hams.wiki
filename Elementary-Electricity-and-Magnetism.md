@@ -10,6 +10,7 @@ This is a lot of material, so we'll break it down into our own components:
 1. Insulators and Conductors
 1. Coulomb’s law and electric force
 1. Current, voltage, amps, resistance, ohm’s laws
+1. Understanding electromagnetic radiation. Putting it all together.
 1. _[TODO]_
 
 
@@ -59,3 +60,9 @@ _**Video**: Current direction | Electrical engineering | Khan Academy_
 
 [![Static Charge](https://img.youtube.com/vi/k9SwNST1eW0/0.jpg)](https://www.youtube.com/watch?v=k9SwNST1eW0)  
 _**Video**: Voltage | Introduction to electrical engineering | Electrical engineering | Khan Academy_
+
+
+## How Electromagnetic Radiation Works: Putting it all together
+
+[![Static Charge](https://img.youtube.com/vi/FWCN_uI5ygY/0.jpg)](https://www.youtube.com/watch?v=FWCN_uI5ygY)  
+_**Video**: Understanding Electromagnetic Radiation! | ICT #5_
