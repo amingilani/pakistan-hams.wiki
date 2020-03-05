@@ -24,7 +24,7 @@ Get this as straight as possible, and create a piece as long as half the target 
 
 #### Characteristics
 
-When mounted vertically polarized, the antenna radiates equally out the sides as visualized below:
+This is an omnidirectional antenna. When mounted vertically polarized, the antenna radiates equally out the sides as visualized below:
 
 ![Dipole antenna](https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Elem-doub-rad-pat-pers.svg/1600px-Elem-doub-rad-pat-pers.svg.png)
 
