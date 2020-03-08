@@ -1,3 +1,7 @@
+_⚠️ **Work in Progress:** This page is not ready for use yet. Please help improve it by editing it, [opening an issue](https://github.com/amingilani/pakistan-hams/issues/new) for a structured discussion, or by talking about it in the PARS community._
+
+-------
+
 The PTA test requires us to learn the following as basic operational knowledge.
 
 >Pakistan Telecom Authority (PTA), PARS, International Telecom Union (ITU), International Amateur Radio Union (IARU) and other Countries Amateur Societies – Basic Knowledge about their locations and functions. Basic Knowledge of the Pakistan Amateur Service Regulations, 2004, International Radio Regulations pertaining to Amateur Radio Service, its various aspects of operation like allocation of frequency bands, Call Signs, interference, distress/emergency transmissions including International Time signals and Frequency Standard Signals. The ‘Q’ code about twenty (20) items should be memorized. Similarly International Phonetic Alphabets, numbers and other abbreviations should be remembered as given below:-   
