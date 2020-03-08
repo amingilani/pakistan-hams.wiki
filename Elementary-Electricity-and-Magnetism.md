@@ -1,5 +1,7 @@
 _⚠️ **Work in Progress:** This page is not ready for use yet. Please help improve it by editing it, [opening an issue](https://github.com/amingilani/pakistan-hams/issues/new) for a structured discussion, or by talking about it in the PARS community._
 
+-------
+
 This section tries to teach you the basics of electricity, what it is and exactly how it flows. This information is vital to your training as an amateur operator and may one day save your life. Some of this information may be new to you, so take your time aborbing this. If at any point you have a question, the community is there to help.
 
 PTA's syllabus requires knowledge of the following:
