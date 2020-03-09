@@ -16,3 +16,7 @@ The authoritative source to base your study on is the PTA-published [licensing e
 1. [Elementary electricity and magnetism](https://github.com/amingilani/pakistan-hams/wiki/Elementary-Electricity-and-Magnetism)
 1. [Elementary radio theory](https://github.com/amingilani/pakistan-hams/wiki/Elementary-Radio-Theory)
 1. [Operational Knowledge](https://github.com/amingilani/pakistan-hams/wiki/Operating-An-Amateur-Radio-Station)
+
+## Misc Material
+
+1. [How to solder](https://github.com/amingilani/pakistan-hams/wiki/Soldering)
