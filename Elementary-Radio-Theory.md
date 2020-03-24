@@ -8,6 +8,29 @@ PTA's syllabus requires knowledge of the following:
 
 This is a lot of material, so don't let it overwhelm you.
 
+## The Electromagnetic Spectrum
+
+The **electromagnetic (EM) spectrum** isn't a physical object. It's an idea we use to help visualize different frequencies and chart out their uses.
+
+> **electromagnetic spectrum**  [noun]  
+> The range of wavelengths or frequencies over which electromagnetic radiation extends.  
+> — [Oxford](https://www.lexico.com/definition/electromagnetic_spectrum)
+
+All EM energy lies on the spectrum, including light, radio waves, ionizing radiation like X-rays and gamma rays, and more. Even your microwave oven operates using a frequency on the EM spectrum.
+
+![EM Spectrum illustrated](https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/EM_Spectrum_Properties_edit.svg/1350px-EM_Spectrum_Properties_edit.svg.png)  
+Image courtesy [Inductiveload](https://en.wikipedia.org/wiki/File:EM_Spectrum_Properties_edit.svg)
+
+### Frequencies and Wavelengths
+
+In radio, a **frequency** is the number of times EM cycles at a given point per second. The unit for this is the **hertz** named after [Heinrich Rudolf Hertz](https://en.wikipedia.org/wiki/Heinrich_Hertz).
+
+The **constant speed of light** in a vacuum is 299,792,458 metres per second, but the more convenient figure to remember is 300,000,000 meters per second.
+
+A **wavelength** is the distance between two full cycles of an EM wave, or an easier way to remember this is the distance between two peaks of an EM wave. Using definitions above, we can define the following general identity for 
+
+Using these two pieces of information above, we can tell that the relationship between wavelength (_λ_) and frequency (_f_) in the form _λ = c / f_, where _c_ is the constant speed of light. An easier way to remember this, though, is that `wavelength = 300 / in_MHz(f)`
+
 
 ## Antennas
 
