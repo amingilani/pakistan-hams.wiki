@@ -27,7 +27,7 @@ Let's break this list down into chunks to memorize:
 
 ## Commonly used Q-codes and procedure words
 
-These Q-codes were originally published in ARRL and are adapted from the ITU conventions.
+These Q-codes were originally published on the [ARRL website](http://www.arrl.org/files/file/Get%20on%20the%20Air/Comm%20w%20Other%20Hams-Q%20Signals.pdf) and are adapted from ITU's [recommendations](https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.1172-0-199510-I!!PDF-E.pdf). [There is no universal reference of Q-codes for ham radio operators](https://ham.stackexchange.com/a/5674/14220).
 
 |Abbreviation | Phrase|
 | ------------- |:-------------|
