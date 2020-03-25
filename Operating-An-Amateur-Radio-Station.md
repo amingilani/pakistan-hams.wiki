@@ -58,7 +58,7 @@ These Q-codes were originally published on the [ARRL website](http://www.arrl.or
 
 ## Procedure words
 
-These were sourced from the [ARRL website](radio procedure ).
+These were sourced from the [ARRL website](http://www.arrl.org/quick-reference-operating-aids).
 
 |Voice | Code | Situation |
 |------|------|-----------|
