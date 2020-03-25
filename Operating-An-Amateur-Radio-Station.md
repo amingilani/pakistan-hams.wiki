@@ -78,13 +78,13 @@ To program the repeater we'll be using the following options:
 * `25 SFT-D`: Repeater Shift Direction
 * `26 OFFEST`: Repeater Offset (MHz)
 
-## Programming CTCSS
+#### Programming CTCSS
 
 This one is fairly easy, just set both `11 R-CTCS` and `13 T-CTCS` to `120.200` Hz. We'll be using the same tone for sending and receiving in this case.
 
 **First make sure your radio is in Frequency Mode**. This varies radio to radio, consult your manual to learn how to do this.
 
-## Programming Repeater Offset
+#### Programming Repeater Offset
 
 When you set a frequency on your radio, it starts listening to it automatically. When you press the transmit button, it starts transmitting. But it also has the ability to **shift** its transmission frequency when you press the button. For this we program it using `25 SFT-D` and `26 OFFEST`.
 
