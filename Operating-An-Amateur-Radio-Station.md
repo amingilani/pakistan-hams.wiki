@@ -25,7 +25,7 @@ Let's break this list down into chunks to memorize:
 1. Commonly used Q-codes and procedure words
 1. _[TODO]_
 
-## Commonly used Q-codes and procedure words
+## Q-codes
 
 These Q-codes were originally published on the [ARRL website](http://www.arrl.org/files/file/Get%20on%20the%20Air/Comm%20w%20Other%20Hams-Q%20Signals.pdf) and are adapted from ITU's [recommendations](https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.1172-0-199510-I!!PDF-E.pdf). [There is no universal reference of Q-codes for ham radio operators](https://ham.stackexchange.com/a/5674/14220).
 
@@ -55,6 +55,20 @@ These Q-codes were originally published on the [ARRL website](http://www.arrl.or
 |QTC | I have ______messages for you (or for ______). <br> How many messages have you to send?|
 |QTH | My location is _________. What is your location? <br> |
 |QTR | The time is _________. What is the correct time? |
+
+## Procedure words
+
+These were sourced from the [ARRL website](radio procedure ).
+
+|Voice | Code | Situation |
+|------|------|-----------|
+|Go ahead | K | Used after calling CQ, or at the end of a transmission, to indicate any station is invited to transmit.|
+|Over | AR | Used after a call to a specific station, before the contact has been established.|
+|  | KN | Used at the end of any transmission when only the specific station contacted is invited to answer.|
+|Stand by or wait | AS | A temporary interruption of the contact.|
+|Roger | R | Indicates a transmission has been received correctly and in full.|
+|Clear | SK | End of contact. SK is sent before the final identification.|
+|Leaving the air or closing the station | CL | Indicates that a station is going off the air, and will not listen or answer any further calls. CL is sent after the final identification.|
 
 ## Operating Through A Repeater
 
